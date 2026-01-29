@@ -1,0 +1,1 @@
+pip install tenseal numpy pandas scikit-learn matplotlib psutil

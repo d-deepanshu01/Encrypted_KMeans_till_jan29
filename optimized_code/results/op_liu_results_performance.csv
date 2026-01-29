@@ -1,0 +1,2 @@
+cpu_stats,rtt_stats,total_runtime,total_iterations
+"{'avg_cpu': np.float64(4.640909090909091), 'max_cpu': np.float64(33.3), 'min_cpu': np.float64(0.5)}","{'avg_rtt': np.float64(0.0005703899595472547), 'max_rtt': np.float64(0.0033431053161621094), 'min_rtt': np.float64(1.621246337890625e-05), 'total_operations': 36}",26.44511842727661,8

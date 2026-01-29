@@ -1,0 +1,2 @@
+cpu_stats,rtt_stats,total_runtime,total_iterations
+"{'avg_cpu': 2.6818181818181817, 'max_cpu': 6.5, 'min_cpu': 0.5}","{'avg_rtt': 0.00028824806213378906, 'max_rtt': 0.0022039413452148438, 'min_rtt': 1.9550323486328125e-05, 'total_operations': 28}",13.221998929977417,6
